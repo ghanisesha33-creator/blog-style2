@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Blog</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to My Blog</h2>
+    <p>Explore articles on technology, programming, and web development.</p>
+</section>
+
+<section class="container">
+    <h2>Featured Articles</h2>
+
+    <div class="card">
+        <h3>Introduction to HTML</h3>
+        <p>HTML is the foundation of every website. Learn the basics of creating web pages.</p>
+        <a href="blog.html">Read More</a>
+    </div>
+
+    <div class="card">
+        <h3>Getting Started with CSS</h3>
+        <p>CSS makes web pages beautiful by adding colors, layouts, and animations.</p>
+        <a href="blog.html">Read More</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 My Blog. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+2. blog.html (Blog Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Blog Articles</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+<article class="post">
+    <h2>Introduction to HTML</h2>
+    <p><strong>Date:</strong> July 15, 2026</p>
+
+    <p>
+        HTML (HyperText Markup Language) is the standard language used to create
+        web pages. It provides the structure of a webpage using headings,
+        paragraphs, links, images, tables, and forms.
+    </p>
+
+    <p>
+        Learning HTML is the first step toward becoming a web developer.
+    </p>
+</article>
+
+<article class="post">
+    <h2>Why Learn CSS?</h2>
+    <p><strong>Date:</strong> July 14, 2026</p>
+
+    <p>
+        CSS (Cascading Style Sheets) controls the appearance of HTML pages.
+        It allows developers to style text, layouts, colors, spacing,
+        and responsive designs.
+    </p>
+
+    <p>
+        Combining HTML and CSS helps create professional and attractive websites.
+    </p>
+</article>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My Blog</p>
+</footer>
+
+</body>
+</html>
+3. about.html (About Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>About Us</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="container">
+
+<h2>Who We Are</h2>
+
+<p>
+This blog shares beginner-friendly tutorials on HTML, CSS, JavaScript,
+and modern web development.
+</p>
+
+<h2>Our Mission</h2>
+
+<p>
+Our mission is to help students and beginners learn web development
+through simple articles and practical examples.
+</p>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 My Blog</p>
+</footer>
+
+</body>
+</html>
+4. style.css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav ul{
+    list-style:none;
+    margin-top:10px;
+}
+
+nav ul li{
+    display:inline;
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+.hero{
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.container{
+    width:80%;
+    margin:30px auto;
+}
+
+.card,
+.post{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.card a{
+    color:#4CAF50;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.card a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}

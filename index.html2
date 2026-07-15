@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Blog</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to My Blog</h2>
+    <p>Discover articles on technology, web development, and programming.</p>
+</section>
+
+<section class="content">
+    <h2>Latest Posts</h2>
+
+    <div class="card">
+        <h3>HTML Basics</h3>
+        <p>Learn the building blocks of every website using HTML.</p>
+        <a href="blog.html">Read More</a>
+    </div>
+
+    <div class="card">
+        <h3>Why Learn CSS?</h3>
+        <p>CSS helps create attractive and responsive web pages.</p>
+        <a href="blog.html">Read More</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 My Blog. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+2. blog.html (Blog Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Articles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Blog Articles</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="content">
+
+<article class="post">
+<h2>Getting Started with HTML</h2>
+
+<p><strong>Date:</strong> July 15, 2026</p>
+
+<p>
+HTML (HyperText Markup Language) is the standard language used to create web pages.
+It provides the structure of websites using elements such as headings, paragraphs,
+images, links, tables, and forms.
+</p>
+
+<p>
+Learning HTML is the first step toward becoming a web developer. Every webpage starts
+with HTML before adding styles using CSS and interactivity using JavaScript.
+</p>
+
+</article>
+
+<article class="post">
+
+<h2>Introduction to CSS</h2>
+
+<p><strong>Date:</strong> July 14, 2026</p>
+
+<p>
+CSS (Cascading Style Sheets) is used to style HTML pages. It controls colors,
+fonts, layouts, spacing, and responsiveness.
+</p>
+
+<p>
+Using CSS makes websites visually attractive and improves user experience across
+desktop and mobile devices.
+</p>
+
+</article>
+
+</main>
+
+<footer>
+<p>&copy; 2026 My Blog</p>
+</footer>
+
+</body>
+</html>
+3. about.html (About Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+<h1>About This Blog</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+</nav>
+
+</header>
+
+<section class="content">
+
+<h2>Who We Are</h2>
+
+<p>
+This blog is created for students and beginners who want to learn
+HTML, CSS, and web development.
+</p>
+
+<h2>Our Mission</h2>
+
+<p>
+Our goal is to provide simple tutorials and informative articles
+that help readers build their web development skills.
+</p>
+
+</section>
+
+<footer>
+<p>&copy; 2026 My Blog</p>
+</footer>
+
+</body>
+</html>
+4. style.css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.content{
+    width:80%;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+.card a{
+    display:inline-block;
+    margin-top:10px;
+    color:#4CAF50;
+    text-decoration:none;
+}
+
+.post{
+    background:white;
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+Output Features
